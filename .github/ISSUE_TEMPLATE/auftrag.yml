@@ -1,0 +1,43 @@
+name: Auftrag
+description: Arbeitsauftrag, den ein Agent ohne Rückfrage bearbeiten kann
+body:
+  - type: markdown
+    attributes:
+      value: "Beschreibe den Auftrag so, dass ihn ein Agent ohne Rückfrage umsetzen kann. Pflichtfelder sind markiert."
+  - type: textarea
+    id: ziel
+    attributes:
+      label: Ziel
+      description: "Was soll danach anders sein, und warum? Ein bis drei Sätze."
+    validations:
+      required: true
+  - type: textarea
+    id: akzeptanzkriterien
+    attributes:
+      label: Akzeptanzkriterien
+      description: "Beobachtbares Verhalten danach, eines je Zeile; welche Tests es belegen, entscheidet der Lauf nach der Teststrategie. Größe: in ein bis zwei Bau-Läufe, sonst aufteilen."
+      placeholder: "- ..."
+    validations:
+      required: true
+  - type: textarea
+    id: nicht-ziele
+    attributes:
+      label: Nicht-Ziele
+      description: "Was ausdrücklich nicht dazugehört (oder „keine“)."
+    validations:
+      required: true
+  - type: textarea
+    id: abnahme
+    attributes:
+      label: Abnahme
+      description: "Befehl, Ablauf oder Screenshot, der das Verhalten zeigt."
+    validations:
+      required: true
+  - type: textarea
+    id: kontext
+    attributes:
+      label: Kontext/Links
+      description: "Hintergrund, betroffene Dateien, verwandte Issues oder Links (optional)."
+    validations:
+      required: false
+  
